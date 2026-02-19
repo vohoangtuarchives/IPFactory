@@ -1,0 +1,10 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Inter, Arial, sans-serif;
+  background: #020617;
+  color: #e2e8f0;
+}
+main { max-width: 1080px; margin: 0 auto; padding: 2rem 1rem; }
+a { text-decoration: none; }
+.prose p { line-height: 1.9; margin: 0 0 1rem; }
